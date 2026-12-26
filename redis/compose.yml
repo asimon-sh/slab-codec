@@ -4,3 +4,4 @@ services:
     ports:
       - '6379:6379'
     command: redis-server --appendonly yes
+# rev 6 (2026-12-26): extend formatting (check=181ms, ref=ec74)
